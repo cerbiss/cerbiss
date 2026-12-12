@@ -1,96 +1,38 @@
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=200&section=header&text=cerbiss&fontSize=70&fontColor=58a6ff&animation=fadeIn&fontAlignY=35"
-    alt="Header cerbiss"
-    width="100%"
-  />
-
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+scalable+applications;Writing+secure+code;One+commit+at+a+time"
-    alt="Typing SVG cerbiss"
-  />
+  <img src="./assets/hero.svg" alt="cerbiss: building scalable applications and writing secure code" width="100%" />
 
   <br /><br />
 
-  <img
-    src="https://komarev.com/ghpvc/?username=cerbiss&label=Profile%20Views&color=58a6ff&style=for-the-badge"
-    alt="Visualizzazioni profilo di cerbiss"
-  />
-  <img
-    src="https://img.shields.io/github/followers/cerbiss?label=Followers&style=for-the-badge&color=58a6ff&labelColor=0d1117"
-    alt="Follower GitHub di cerbiss"
-  />
-  <a href="https://github.com/cerbiss">
-    <img
-      src="https://img.shields.io/badge/GitHub-cerbiss-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff"
-      alt="Profilo GitHub di cerbiss"
-    />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <p><i>"Building scalable applications and writing secure code, one commit at a time."</i></p>
-</div>
-
-<br />
-
-<div align="center">
-  <img
-    src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,git,github,docker,linux&theme=dark"
-    alt="Tech stack di cerbiss"
-  />
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/cerbiss">
-    <img
-      src="https://github-stats-extended.vercel.app/api?username=cerbiss&show_icons=true&include_all_commits=true&count_private=true&theme=react&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&border_color=58a6ff&rank_icon=github"
-      alt="Statistiche GitHub di cerbiss"
-      height="170"
-    />
-  </a>
-  <a href="https://github.com/cerbiss">
-    <img
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=cerbiss&layout=compact&langs_count=8&theme=react&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=58a6ff"
-      alt="Linguaggi più usati da cerbiss"
-      height="170"
-    />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/cerbiss">
-    <img
-      src="https://streak-stats.demolab.com?user=cerbiss&theme=react&background=0D1117&border=58A6FF&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E"
-      alt="Streak GitHub di cerbiss"
-      width="100%"
-    />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=cerbiss&label=Profile%20Views&color=7b4dff&style=for-the-badge" alt="Visualizzazioni profilo di cerbiss" />
+  <img src="https://img.shields.io/github/followers/cerbiss?label=Followers&style=for-the-badge&color=2bbfa8&labelColor=07061a" alt="Follower GitHub di cerbiss" />
   <a href="https://github.com/cerbiss?tab=repositories">
-    <img
-      src="https://img.shields.io/badge/Explore_my_Repositories-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff"
-      alt="Repository di cerbiss"
-    />
+    <img src="https://img.shields.io/badge/Repositories-Explore-d9569a?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=07061a" alt="Repository di cerbiss" />
   </a>
 </div>
 
-<br /><br />
+<br />
 
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=120&section=footer"
-    alt="Footer cerbiss"
-    width="100%"
-  />
+  <img src="./assets/constellation.svg" alt="Tech stack: JavaScript, TypeScript, React, Next.js, Node.js, Python, Git, GitHub, Docker, Linux" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <a href="https://github.com/cerbiss">
+    <img src="https://github-stats-extended.vercel.app/api?username=cerbiss&show_icons=true&include_all_commits=true&count_private=true&bg_color=07061a&title_color=7b4dff&icon_color=5ef2d6&text_color=e9e6ff&border_color=2a2456&rank_icon=github" alt="Statistiche GitHub di cerbiss" height="170" />
+  </a>
+  <a href="https://github.com/cerbiss">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=cerbiss&layout=compact&langs_count=8&bg_color=07061a&title_color=ff8fc7&text_color=e9e6ff&border_color=2a2456" alt="Linguaggi più usati da cerbiss" height="170" />
+  </a>
+  <br /><br />
+  <a href="https://github.com/cerbiss">
+    <img src="https://streak-stats.demolab.com?user=cerbiss&background=07061A&border=2A2456&stroke=2A2456&ring=FF8FC7&fire=FF8FC7&currStreakNum=E9E6FF&sideNums=E9E6FF&currStreakLabel=FF8FC7&sideLabels=C9B6FF&dates=8A90A6" alt="Streak GitHub di cerbiss" width="100%" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer.svg" alt="One commit at a time" width="100%" />
 </div>
